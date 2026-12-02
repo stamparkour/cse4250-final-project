@@ -1,0 +1,17 @@
+# ignore build
+/build/
+/out/
+
+# VS specific
+/.vs/
+/CMakeSettings.json
+
+#gtest
+/Testing/
+
+# obsidian
+/.obsidian
+# datasets, see tools/get_data.sh
+/data/
+# python
+__pycache__/
